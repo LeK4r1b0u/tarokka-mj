@@ -1,0 +1,384 @@
+{
+  "format": "tarokka-deck",
+  "version": 1,
+  "cards": [
+    {
+      "id": "common-swords-A",
+      "name": "As des Épées",
+      "omen": "Un seuil s’ouvre là où tu voyais un mur. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-2",
+      "name": "Deux des Épées",
+      "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-3",
+      "name": "Trois des Épées",
+      "omen": "Trois voix parlent. Une seule dit la vérité. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-4",
+      "name": "Quatre des Épées",
+      "omen": "Une porte apparemment close cache un passage. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-5",
+      "name": "Cinq des Épées",
+      "omen": "Une main secourable porte peut-être un couteau. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-6",
+      "name": "Six des Épées",
+      "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-7",
+      "name": "Sept des Épées",
+      "omen": "Le silence d’un témoin en dit plus qu’un discours. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-8",
+      "name": "Huit des Épées",
+      "omen": "Ce qui était enterré commence à se souvenir. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-9",
+      "name": "Neuf des Épées",
+      "omen": "Une victoire proche cache son prix en petits caractères. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-swords-10",
+      "name": "Dix des Épées",
+      "omen": "Le cercle se referme, mais une issue reste possible. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-swords-J",
+      "name": "Valet des Épées",
+      "omen": "Un messager frappe avant l’aube. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-swords-Q",
+      "name": "Dame des Épées",
+      "omen": "Une volonté plus ancienne que la tienne entre en scène. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-swords-K",
+      "name": "Roi des Épées",
+      "omen": "Un pouvoir déjà installé défend son territoire. Une décision tranchante approche.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-A",
+      "name": "As des Glyphes",
+      "omen": "Un seuil s’ouvre là où tu voyais un mur. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-2",
+      "name": "Deux des Glyphes",
+      "omen": "Deux routes se ressemblent. Une seule garde ta trace. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-3",
+      "name": "Trois des Glyphes",
+      "omen": "Trois voix parlent. Une seule dit la vérité. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-4",
+      "name": "Quatre des Glyphes",
+      "omen": "Une porte apparemment close cache un passage. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-5",
+      "name": "Cinq des Glyphes",
+      "omen": "Une main secourable porte peut-être un couteau. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-6",
+      "name": "Six des Glyphes",
+      "omen": "Un ancien serment revient collecter ce qu’on lui doit. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-7",
+      "name": "Sept des Glyphes",
+      "omen": "Le silence d’un témoin en dit plus qu’un discours. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-8",
+      "name": "Huit des Glyphes",
+      "omen": "Ce qui était enterré commence à se souvenir. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-9",
+      "name": "Neuf des Glyphes",
+      "omen": "Une victoire proche cache son prix en petits caractères. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-glyphs-10",
+      "name": "Dix des Glyphes",
+      "omen": "Le cercle se referme, mais une issue reste possible. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-glyphs-J",
+      "name": "Valet des Glyphes",
+      "omen": "Un messager frappe avant l’aube. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-glyphs-Q",
+      "name": "Dame des Glyphes",
+      "omen": "Une volonté plus ancienne que la tienne entre en scène. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-glyphs-K",
+      "name": "Roi des Glyphes",
+      "omen": "Un pouvoir déjà installé défend son territoire. Un signe ancien attend d’être lu.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-A",
+      "name": "As des Pièces",
+      "omen": "Un seuil s’ouvre là où tu voyais un mur. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-2",
+      "name": "Deux des Pièces",
+      "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-3",
+      "name": "Trois des Pièces",
+      "omen": "Trois voix parlent. Une seule dit la vérité. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-4",
+      "name": "Quatre des Pièces",
+      "omen": "Une porte apparemment close cache un passage. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-5",
+      "name": "Cinq des Pièces",
+      "omen": "Une main secourable porte peut-être un couteau. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-6",
+      "name": "Six des Pièces",
+      "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-7",
+      "name": "Sept des Pièces",
+      "omen": "Le silence d’un témoin en dit plus qu’un discours. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-8",
+      "name": "Huit des Pièces",
+      "omen": "Ce qui était enterré commence à se souvenir. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-9",
+      "name": "Neuf des Pièces",
+      "omen": "Une victoire proche cache son prix en petits caractères. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-coins-10",
+      "name": "Dix des Pièces",
+      "omen": "Le cercle se referme, mais une issue reste possible. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-coins-J",
+      "name": "Valet des Pièces",
+      "omen": "Un messager frappe avant l’aube. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-coins-Q",
+      "name": "Dame des Pièces",
+      "omen": "Une volonté plus ancienne que la tienne entre en scène. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-coins-K",
+      "name": "Roi des Pièces",
+      "omen": "Un pouvoir déjà installé défend son territoire. Une dette ou un trésor change de main.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-A",
+      "name": "As des Étoiles",
+      "omen": "Un seuil s’ouvre là où tu voyais un mur. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-2",
+      "name": "Deux des Étoiles",
+      "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-3",
+      "name": "Trois des Étoiles",
+      "omen": "Trois voix parlent. Une seule dit la vérité. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-4",
+      "name": "Quatre des Étoiles",
+      "omen": "Une porte apparemment close cache un passage. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-5",
+      "name": "Cinq des Étoiles",
+      "omen": "Une main secourable porte peut-être un couteau. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-6",
+      "name": "Six des Étoiles",
+      "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-7",
+      "name": "Sept des Étoiles",
+      "omen": "Le silence d’un témoin en dit plus qu’un discours. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-8",
+      "name": "Huit des Étoiles",
+      "omen": "Ce qui était enterré commence à se souvenir. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-9",
+      "name": "Neuf des Étoiles",
+      "omen": "Une victoire proche cache son prix en petits caractères. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "common-stars-10",
+      "name": "Dix des Étoiles",
+      "omen": "Le cercle se referme, mais une issue reste possible. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-stars-J",
+      "name": "Valet des Étoiles",
+      "omen": "Un messager frappe avant l’aube. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-stars-Q",
+      "name": "Dame des Étoiles",
+      "omen": "Une volonté plus ancienne que la tienne entre en scène. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-stars-K",
+      "name": "Roi des Étoiles",
+      "omen": "Un pouvoir déjà installé défend son territoire. Une constellation indique un chemin incertain.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-special-rouge",
+      "name": "Le Joker rouge",
+      "omen": "Le destin change de règle sans prévenir.",
+      "description": "",
+      "note": ""
+    },
+    {
+      "id": "high-special-noir",
+      "name": "Le Joker noir",
+      "omen": "Une carte absente du jeu vient de prendre place.",
+      "description": "",
+      "note": ""
+    }
+  ]
+}
