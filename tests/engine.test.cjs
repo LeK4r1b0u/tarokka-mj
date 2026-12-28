@@ -31,7 +31,16 @@ assert.equal(BASE_DECK.length, 54);
 assert.equal(BASE_DECK.filter((card) => card.pack === "common").length, 40);
 assert.equal(BASE_DECK.filter((card) => card.pack === "high").length, 14);
 assert.equal(new Set(BASE_DECK.map((card) => card.id)).size, 54);
-assert.ok(BASE_DECK.every((card) => Object.hasOwn(card, "description")));
+assert.ok(BASE_DECK.every((card) => card.name && card.omen && card.description));
+assert.equal(BASE_DECK.filter((card) => card.suit === "special").length, 14);
+assert.deepEqual(
+  Array.from(BASE_DECK.filter((card) => card.pack === "high"), (card) => card.id),
+  Array.from({ length: 14 }, (_, index) => `high-special-${index + 1}`),
+);
+assert.equal(BASE_DECK[0].name, "La Vengeresse");
+assert.equal(BASE_DECK.find((card) => card.id === "high-special-14").name, "Les Brumes");
+assert.ok(!BASE_DECK.some((card) => ["high-special-rouge", "high-special-noir"].includes(card.id)));
+assert.ok(!BASE_DECK.some((card) => /^high-(swords|glyphs|coins|stars)-/.test(card.id)));
 
 for (let index = 0; index < 1000; index += 1) {
   const reading = createReading(BASE_DECK);
@@ -58,10 +67,29 @@ assert.equal(Object.keys(fromCsv).length, 54);
 assert.deepEqual(Object.keys(fromCsv), Object.keys(fromJson));
 assert.equal(fromCsv["common-swords-A"].name, fromJson["common-swords-A"].name);
 
+const finalJson = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../content/tarokka-modele-descriptions.json"), "utf8"));
+const finalCsv = fs.readFileSync(path.resolve(__dirname, "../content/tarokka-modele-descriptions.csv"), "utf8");
+const fromFinalJson = parseDeckImport(JSON.stringify(finalJson));
+const fromFinalCsv = parseDeckImport(finalCsv);
+assert.equal(Object.keys(fromFinalJson).length, 54);
+assert.equal(Object.keys(fromFinalCsv).length, 54);
+for (const card of BASE_DECK) {
+  for (const field of ["name", "omen", "description", "note"]) {
+    assert.equal(fromFinalJson[card.id][field], card[field], `JSON ${card.id} ${field}`);
+    assert.equal(fromFinalCsv[card.id][field], card[field], `CSV ${card.id} ${field}`);
+  }
+}
+
 const multilineCsv = '"id","name","omen","description","note"\r\n' +
   '"common-swords-A","As des Épées","Un présage","Ligne 1, avec virgule\nLigne ""2"" entre guillemets","Note MJ"';
 const multiline = parseDeckImport(multilineCsv)["common-swords-A"];
 assert.equal(multiline.description, 'Ligne 1, avec virgule\nLigne "2" entre guillemets');
+
+const semicolonCsv = '"id";"name";"omen";"description";"note"\r\n' +
+  '"common-swords-A";"La Vengeresse";"Un présage";"Ligne 1; avec point-virgule\nLigne ""2"" entre guillemets";"Note MJ"';
+const semicolon = parseDeckImport(semicolonCsv)["common-swords-A"];
+assert.equal(semicolon.name, "La Vengeresse");
+assert.equal(semicolon.description, 'Ligne 1; avec point-virgule\nLigne "2" entre guillemets');
 
 const partial = parseDeckImport('"id","description"\n"common-swords-A","Description partielle"');
 assert.deepEqual(Object.keys(partial["common-swords-A"]), ["description"]);
@@ -72,4 +100,4 @@ assert.throws(() => parseDeckImport('{"cards":[{"id":"common-swords-A","descript
 assert.throws(() => parseDeckImport('{"cards":[{"id":"common-swords-A","description":42}]}'), /doit être du texte/);
 assert.throws(() => parseDeckImport('"id","description"\n"common-swords-A","Guillemet non fermé'), /guillemet non fermé/);
 
-console.log("OK : 54 cartes, 1000 tirages sans doublon, imports JSON et CSV, textes multilignes et erreurs validés.");
+console.log("OK : 54 cartes finalisées, 40 communes et 14 arcanes, 1000 tirages, imports JSON et CSV à virgules ou points-virgules validés.");

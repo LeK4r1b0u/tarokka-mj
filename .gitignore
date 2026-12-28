@@ -7,3 +7,6 @@ dist/
 !.env.example
 coverage/
 *.log
+
+# PNG restaurés à l’identique par npm run icons
+public/icons/*.png

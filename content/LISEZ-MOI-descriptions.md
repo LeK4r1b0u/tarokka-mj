@@ -1,10 +1,10 @@
 # Kit de descriptions Tarokka
 
-Ce kit contient les 54 identifiants stables du prototype.
+Ce kit contient le deck final de 54 cartes : 40 cartes communes et 14 arcanes majeurs. Les noms, présages et descriptions sont déjà renseignés. Les notes MJ sont vides par défaut.
 
 ## Fichiers
 
-- tarokka-modele-descriptions.csv : à ouvrir dans Excel ou LibreOffice.
+- tarokka-modele-descriptions.csv : CSV UTF-8 avec BOM, à ouvrir dans Excel ou LibreOffice et à importer dans l’application.
 - tarokka-modele-descriptions.json : à importer directement ou à modifier dans un éditeur de texte.
 
 ## Colonnes et champs
@@ -19,7 +19,7 @@ Tu peux remplir seulement certaines cartes. Les champs laissés vides dans un im
 
 ## Import dans l’application
 
-Ouvre Deck & textes, puis Importer. Sélectionne le CSV ou le JSON. L’import vérifie les identifiants, les doublons et les types de champs avant d’appliquer les modifications.
+Ouvre Deck & textes, puis Importer. Sélectionne le CSV ou le JSON. Les CSV à virgules et à points-virgules sont acceptés. L’import vérifie les identifiants, les doublons et les types de champs, puis nettoie les espaces au début et à la fin des valeurs.
 
 Les descriptions sont destinées à être affichées aux joueurs. Les notes MJ restent privées.
 

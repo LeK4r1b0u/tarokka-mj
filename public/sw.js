@@ -1,4 +1,4 @@
-const CACHE_NAME = "tarokka-shell-v1";
+const CACHE_NAME = "tarokka-shell-v2";
 const CORE_ASSETS = [
   "/",
   "/index.html",

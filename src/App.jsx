@@ -43,7 +43,7 @@ const POSITIONS = [
     title: "L’allié puissant",
     short: "Allié",
     pack: "high",
-    description: "La première carte supérieure désigne un allié capable d’aider les personnages.",
+    description: "Le premier arcane majeur désigne un allié capable d’aider les personnages.",
     prompt: "Quelqu’un connaît ton nom et pourrait choisir de t’aider.",
   },
   {
@@ -52,109 +52,715 @@ const POSITIONS = [
     title: "La position de Strahd",
     short: "Strahd",
     pack: "high",
-    description: "La deuxième carte supérieure indique où Strahd attendra dans Castle Ravenloft.",
+    description: "Le deuxième arcane majeur indique où Strahd attendra dans Castle Ravenloft.",
     prompt: "Le comte a déjà choisi la pièce où se jouera la dernière scène.",
   },
 ];
 
-const SUITS = [
-  { id: "swords", name: "Épées", playing: "Piques", color: "#d7d2e2", omen: "Une décision tranchante approche." },
-  { id: "glyphs", name: "Glyphes", playing: "Cœurs", color: "#e7a5b5", omen: "Un signe ancien attend d’être lu." },
-  { id: "coins", name: "Pièces", playing: "Carreaux", color: "#dfbd72", omen: "Une dette ou un trésor change de main." },
-  { id: "stars", name: "Étoiles", playing: "Trèfles", color: "#a8c9c2", omen: "Une constellation indique un chemin incertain." },
+const BASE_DECK = [
+  {
+    "id": "common-swords-A",
+    "name": "La Vengeresse",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "A",
+    "value": 1,
+    "color": "#d7d2e2",
+    "omen": "Un seuil s’ouvre là où tu voyais un mur. Une décision tranchante approche.",
+    "description": "Justice et réparation des injustices par vengeance ; individus investis dans une quête pour débarrasser le mon d’un grand mal",
+    "note": ""
+  },
+  {
+    "id": "common-swords-2",
+    "name": "Le Paladin",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "2",
+    "value": 2,
+    "color": "#d7d2e2",
+    "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une décision tranchante approche.",
+    "description": "Combattants altruistes et justes ; individus intègres qui vivent en suivant un code d’honneur",
+    "note": ""
+  },
+  {
+    "id": "common-swords-3",
+    "name": "Le Soldat",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "3",
+    "value": 3,
+    "color": "#d7d2e2",
+    "omen": "Trois voix parlent. Une seule dit la vérité. Une décision tranchante approche.",
+    "description": "Guerre et sacrifice ; l’endurance pour résister à une grande adversité",
+    "note": ""
+  },
+  {
+    "id": "common-swords-4",
+    "name": "Le Mercenaire",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "4",
+    "value": 4,
+    "color": "#d7d2e2",
+    "omen": "Une porte apparemment close cache un passage. Une décision tranchante approche.",
+    "description": "Force intérieure et courage ; individus qui combattent pour le pouvoir et les richesses",
+    "note": ""
+  },
+  {
+    "id": "common-swords-5",
+    "name": "Le Myrmidon",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "5",
+    "value": 5,
+    "color": "#d7d2e2",
+    "omen": "Une main secourable porte peut-être un couteau. Une décision tranchante approche.",
+    "description": "Grands héros ; un soudain revers du destin ; la victoire du probable perdant contre un puissant ennemi",
+    "note": ""
+  },
+  {
+    "id": "common-swords-6",
+    "name": "Le Berserker",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "6",
+    "value": 6,
+    "color": "#d7d2e2",
+    "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une décision tranchante approche.",
+    "description": "L’aspect brutal et barbare de la guerre ; soif de sang ; individus dont la nature est bestiale",
+    "note": ""
+  },
+  {
+    "id": "common-swords-7",
+    "name": "L’Encapuchonné",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "7",
+    "value": 7,
+    "color": "#d7d2e2",
+    "omen": "Le silence d’un témoin en dit plus qu’un discours. Une décision tranchante approche.",
+    "description": "Bigoterie, intolérance et xénophobie ; une présence mystérieuse ou un nouveau venu",
+    "note": ""
+  },
+  {
+    "id": "common-swords-8",
+    "name": "Le Dictateur",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "8",
+    "value": 8,
+    "color": "#d7d2e2",
+    "omen": "Ce qui était enterré commence à se souvenir. Une décision tranchante approche.",
+    "description": "Tous les défauts des gouvernements et du commandement ; individus qui règnent par la peur et la violence",
+    "note": ""
+  },
+  {
+    "id": "common-swords-9",
+    "name": "Le Tortionnaire",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "9",
+    "value": 9,
+    "color": "#d7d2e2",
+    "omen": "Une victoire proche cache son prix en petits caractères. Une décision tranchante approche.",
+    "description": "L’imminence d’une souffrance ou d’une impitoyable cruauté ; individu irrémédiablement malfaisant ou sadique",
+    "note": ""
+  },
+  {
+    "id": "common-swords-10",
+    "name": "Le Combattant",
+    "pack": "common",
+    "suit": "swords",
+    "suitName": "Épées",
+    "rank": "10",
+    "value": 10,
+    "color": "#d7d2e2",
+    "omen": "Le cercle se referme, mais une issue reste possible. Une décision tranchante approche.",
+    "description": "Force et puissance personnifiées ; violence ; ceux qui utilisent la force pour atteindre leurs objectifs",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-A",
+    "name": "Le Moine",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "A",
+    "value": 1,
+    "color": "#e7a5b5",
+    "omen": "Un seuil s’ouvre là où tu voyais un mur. Un signe ancien attend d’être lu.",
+    "description": "Sérénité ; force intérieure et indépendance ; assurance suprême sans arrogance",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-2",
+    "name": "Le Missionnaire",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "2",
+    "value": 2,
+    "color": "#e7a5b5",
+    "omen": "Deux routes se ressemblent. Une seule garde ta trace. Un signe ancien attend d’être lu.",
+    "description": "Individus qui transmettent sagesse et foi ; avertissement quant à la propagation de la peur et de l’ignorance",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-3",
+    "name": "La Guérisseuse",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "3",
+    "value": 3,
+    "color": "#e7a5b5",
+    "omen": "Trois voix parlent. Une seule dit la vérité. Un signe ancien attend d’être lu.",
+    "description": "Guérison ; maladie mentale, maladie physique, ou malédiction contagieuse ; individus versés dans l’application des soins",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-4",
+    "name": "La Bergère",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "4",
+    "value": 4,
+    "color": "#e7a5b5",
+    "omen": "Une porte apparemment close cache un passage. Un signe ancien attend d’être lu.",
+    "description": "Individus qui protègent autrui ; quelqu’un qui porte un fardeau bien trop lourd pour lui tout seul",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-5",
+    "name": "Le Druide",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "5",
+    "value": 5,
+    "color": "#e7a5b5",
+    "omen": "Une main secourable porte peut-être un couteau. Un signe ancien attend d’être lu.",
+    "description": "Ambivalence et cruauté de la nature et de ceux attirés par elle : trouble intérieur",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-6",
+    "name": "L’Anarchiste",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "6",
+    "value": 6,
+    "color": "#e7a5b5",
+    "omen": "Un ancien serment revient collecter ce qu’on lui doit. Un signe ancien attend d’être lu.",
+    "description": "Changement fondamental d’un individu dont les convictions sont mises à l’épreuve",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-7",
+    "name": "Le Charlatan",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "7",
+    "value": 7,
+    "color": "#e7a5b5",
+    "omen": "Le silence d’un témoin en dit plus qu’un discours. Un signe ancien attend d’être lu.",
+    "description": "Menteurs ; individus qui prétendent croire à quelque chose mais qui croient, en réalité, à autre chose",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-8",
+    "name": "L’Evêque",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "8",
+    "value": 8,
+    "color": "#e7a5b5",
+    "omen": "Ce qui était enterré commence à se souvenir. Un signe ancien attend d’être lu.",
+    "description": "Stricte adhésion à un code ou une croyance ; individus qui complotent et planifient",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-9",
+    "name": "Le Traître",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "9",
+    "value": 9,
+    "color": "#e7a5b5",
+    "omen": "Une victoire proche cache son prix en petits caractères. Un signe ancien attend d’être lu.",
+    "description": "Trahison de quelqu’un de proche et de fiable ; un amoindrissement ou une perte de foi",
+    "note": ""
+  },
+  {
+    "id": "common-glyphs-10",
+    "name": "Le Prêtre",
+    "pack": "common",
+    "suit": "glyphs",
+    "suitName": "Glyphes",
+    "rank": "10",
+    "value": 10,
+    "color": "#e7a5b5",
+    "omen": "Le cercle se referme, mais une issue reste possible. Un signe ancien attend d’être lu.",
+    "description": "Eveil spirituel ; individus qui suivent une divinité, un système de valeur ou un but supérieur",
+    "note": ""
+  },
+  {
+    "id": "common-coins-A",
+    "name": "La Bretteuse",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "A",
+    "value": 1,
+    "color": "#dfbd72",
+    "omen": "Un seuil s’ouvre là où tu voyais un mur. Une dette ou un trésor change de main.",
+    "description": "Individus qui aiment l’argent mais le distribuent pourtant sans compter ; vauriens ou canailles sympathiques",
+    "note": ""
+  },
+  {
+    "id": "common-coins-2",
+    "name": "La Philanthrope",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "2",
+    "value": 2,
+    "color": "#dfbd72",
+    "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une dette ou un trésor change de main.",
+    "description": "Oeuvre de bienfaisance et don à grande échelle ; individus qui utilisent leurs richesses pour combattre le mal et les maladies",
+    "note": ""
+  },
+  {
+    "id": "common-coins-3",
+    "name": "Le Négociant",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "3",
+    "value": 3,
+    "color": "#dfbd72",
+    "omen": "Trois voix parlent. Une seule dit la vérité. Une dette ou un trésor change de main.",
+    "description": "Commerce ; contrebande et marché noir ; troc équitable et juste",
+    "note": ""
+  },
+  {
+    "id": "common-coins-4",
+    "name": "La Marchande",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "4",
+    "value": 4,
+    "color": "#dfbd72",
+    "omen": "Une porte apparemment close cache un passage. Une dette ou un trésor change de main.",
+    "description": "Une marchandise rare ou une opportunité d’affaires ; opérations commerciales dangereuses ou malhonnêtes",
+    "note": ""
+  },
+  {
+    "id": "common-coins-5",
+    "name": "Le Membre de guilde",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "5",
+    "value": 5,
+    "color": "#dfbd72",
+    "omen": "Une main secourable porte peut-être un couteau. Une dette ou un trésor change de main.",
+    "description": "Individus au même état d’esprit rassemblés autour d’un objectif commun ; fierté du travail bien fait",
+    "note": ""
+  },
+  {
+    "id": "common-coins-6",
+    "name": "Le Mendiant",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "6",
+    "value": 6,
+    "color": "#dfbd72",
+    "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une dette ou un trésor change de main.",
+    "description": "Changement soudain de statut ou revers économique",
+    "note": ""
+  },
+  {
+    "id": "common-coins-7",
+    "name": "La Voleuse",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "7",
+    "value": 7,
+    "color": "#dfbd72",
+    "omen": "Le silence d’un témoin en dit plus qu’un discours. Une dette ou un trésor change de main.",
+    "description": "Individus qui volent ou cambriolent ; perte d’un bien, de la beauté, de l’innocence, d’une amitié ou de réputation",
+    "note": ""
+  },
+  {
+    "id": "common-coins-8",
+    "name": "Le Percepteur",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "8",
+    "value": 8,
+    "color": "#dfbd72",
+    "omen": "Ce qui était enterré commence à se souvenir. Une dette ou un trésor change de main.",
+    "description": "Corruption ; honnêteté au sein d’un gouvernement ou d’une organisation corrompus",
+    "note": ""
+  },
+  {
+    "id": "common-coins-9",
+    "name": "L’Avare",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "9",
+    "value": 9,
+    "color": "#dfbd72",
+    "omen": "Une victoire proche cache son prix en petits caractères. Une dette ou un trésor change de main.",
+    "description": "Richesses amassées ; individus irrémédiablement mécontents ou qui estiment que l’argent est insignifiant",
+    "note": ""
+  },
+  {
+    "id": "common-coins-10",
+    "name": "Le Roublard",
+    "pack": "common",
+    "suit": "coins",
+    "suitName": "Pièces",
+    "rank": "10",
+    "value": 10,
+    "color": "#dfbd72",
+    "omen": "Le cercle se referme, mais une issue reste possible. Une dette ou un trésor change de main.",
+    "description": "Tous ceux pour qui l’argent est important ; individus qui pensent que l’argent est la clé de leur succès",
+    "note": ""
+  },
+  {
+    "id": "common-stars-A",
+    "name": "La Transmutatrice",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "A",
+    "value": 1,
+    "color": "#a8c9c2",
+    "omen": "Un seuil s’ouvre là où tu voyais un mur. Une constellation indique un chemin incertain.",
+    "description": "Une nouvelle découverte ; l’avènement de choses inattendues ; chaos et conséquences imprévues",
+    "note": ""
+  },
+  {
+    "id": "common-stars-2",
+    "name": "La Devineresse",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "2",
+    "value": 2,
+    "color": "#a8c9c2",
+    "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une constellation indique un chemin incertain.",
+    "description": "La recherche de connaissances tempérée par la sagesse ; vérité et honnêteté ; sages et prophétie",
+    "note": ""
+  },
+  {
+    "id": "common-stars-3",
+    "name": "L’Enchanteresse",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "3",
+    "value": 3,
+    "color": "#a8c9c2",
+    "omen": "Trois voix parlent. Une seule dit la vérité. Une constellation indique un chemin incertain.",
+    "description": "Trouble intime provoqué par la confusion, peur de l’échec ou fausse information",
+    "note": ""
+  },
+  {
+    "id": "common-stars-4",
+    "name": "L’Abjuratrice",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "4",
+    "value": 4,
+    "color": "#a8c9c2",
+    "omen": "Une porte apparemment close cache un passage. Une constellation indique un chemin incertain.",
+    "description": "Individus guidés par la logique, le raisonnement ; information ou indice négligés mais pourtant importants",
+    "note": ""
+  },
+  {
+    "id": "common-stars-5",
+    "name": "L’Elémentaliste",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "5",
+    "value": 5,
+    "color": "#a8c9c2",
+    "omen": "Une main secourable porte peut-être un couteau. Une constellation indique un chemin incertain.",
+    "description": "Triomphe de la nature sur la civilisation ; désastres naturels et récoltes abondantes",
+    "note": ""
+  },
+  {
+    "id": "common-stars-6",
+    "name": "L’Evocatrice",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "6",
+    "value": 6,
+    "color": "#a8c9c2",
+    "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une constellation indique un chemin incertain.",
+    "description": "Puissance magique ou surnaturelle incontrôlable ; magie à des fins destructices",
+    "note": ""
+  },
+  {
+    "id": "common-stars-7",
+    "name": "L’Illusionniste",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "7",
+    "value": 7,
+    "color": "#a8c9c2",
+    "omen": "Le silence d’un témoin en dit plus qu’un discours. Une constellation indique un chemin incertain.",
+    "description": "Mensonges et tromperie ; grandes conspirations ; sociétés secrètes ; présence d’un arnaqueur ou d’un saboteur",
+    "note": ""
+  },
+  {
+    "id": "common-stars-8",
+    "name": "Le Nécromancien",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "8",
+    "value": 8,
+    "color": "#a8c9c2",
+    "omen": "Ce qui était enterré commence à se souvenir. Une constellation indique un chemin incertain.",
+    "description": "Événement anormaux et obsessions maladives ; individus engagés sur la voie de la destruction",
+    "note": ""
+  },
+  {
+    "id": "common-stars-9",
+    "name": "L’Invocatrice",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "9",
+    "value": 9,
+    "color": "#a8c9c2",
+    "omen": "Une victoire proche cache son prix en petits caractères. Une constellation indique un chemin incertain.",
+    "description": "L'imminence d'une menace surnaturelle imprévue ; individus qui se voient comme les égaux des dieux",
+    "note": ""
+  },
+  {
+    "id": "common-stars-10",
+    "name": "Le Magicien",
+    "pack": "common",
+    "suit": "stars",
+    "suitName": "Étoiles",
+    "rank": "10",
+    "value": 10,
+    "color": "#a8c9c2",
+    "omen": "Le cercle se referme, mais une issue reste possible. Une constellation indique un chemin incertain.",
+    "description": "Mystères et énigmes ; l’inconnu ; individus qui briguent par le pouvoir magique et de grandes connaissance",
+    "note": ""
+  },
+  {
+    "id": "high-special-1",
+    "name": "L’Artefact",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "I",
+    "value": 11,
+    "color": "#dfbd72",
+    "omen": "Une relique capable de changer la partie sommeille quelque part. La protéger, la voler ou la détruire aura un prix.",
+    "description": "L’importance d’un objet matériellement que l’on doit obtenir, protéger ou détruire à tout prix",
+    "note": ""
+  },
+  {
+    "id": "high-special-2",
+    "name": "L’Homme brisé",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "II",
+    "value": 12,
+    "color": "#8f9bb3",
+    "omen": "Une défaite ancienne laisse encore une place vide à table. Quelqu’un pourrait en faire une force, ou un piège.",
+    "description": "Défaite, échec et désespoir ; la perte de quelque chose ou de quelqu’un d’important, qui provoque un sentiment d’incomplétude",
+    "note": ""
+  },
+  {
+    "id": "high-special-3",
+    "name": "L’innocente",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "III",
+    "value": 13,
+    "color": "#e7a5b5",
+    "omen": "Une vie précieuse ignore le danger qui la chasse. La protéger pourrait te mettre dans le viseur de Strahd.",
+    "description": "Un être d’une grande importance dont la vie est en danger (et qui peut être sans défense ou simplement inconscient du péril)",
+    "note": ""
+  },
+  {
+    "id": "high-special-4",
+    "name": "La Bête",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "IV",
+    "value": 14,
+    "color": "#b86f6f",
+    "omen": "Une rage ancienne se cache derrière un visage familier. Ne confonds pas la cage avec la bête.",
+    "description": "Une rage ou une passion importante ; quelque chose de bestial ou de nocif, sous-jacent ou qui se cache au vu et su de tous",
+    "note": ""
+  },
+  {
+    "id": "high-special-5",
+    "name": "La Marionnette",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "V",
+    "value": 15,
+    "color": "#b8a9d9",
+    "omen": "Quelqu’un tire les ficelles depuis l’ombre. La main qui te tend une aide pourrait ne pas être libre.",
+    "description": "La présence d’un espoir ou d’un séide au service d’une puissance supérieure ; une rencontre avec une personne manipulée ou un sous-fifre",
+    "note": ""
+  },
+  {
+    "id": "high-special-6",
+    "name": "La Tentatrice",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "VI",
+    "value": 16,
+    "color": "#e7a5b5",
+    "omen": "Une offre trop belle cache un piège bien habillé. La tentation connaît déjà ton nom.",
+    "description": "Personne induite en erreur ou mise en danger par la tentation ou l’irresponsabilité ; quelqu’un qui tente autrui à des fins malveillantes",
+    "note": ""
+  },
+  {
+    "id": "high-special-7",
+    "name": "Le Bourreau",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "VII",
+    "value": 17,
+    "color": "#a87c84",
+    "omen": "Une accusation circule plus vite que la vérité. La sentence pourrait tomber avant le procès.",
+    "description": "La mort imminente de quelqu’un injustement ou justement condamné ; fausses accusations ou poursuites judiciaires injustifiés",
+    "note": ""
+  },
+  {
+    "id": "high-special-8",
+    "name": "Le Cavalier",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "VIII",
+    "value": 18,
+    "color": "#9aa7b8",
+    "omen": "Un cavalier sans visage annonce une perte irréparable. Les portes closes ne l’arrêteront pas.",
+    "description": "La mort ; désastre sous la forme d’une perte de richesse ou de propriété, horrible défaire ou extinction d’une lignée",
+    "note": ""
+  },
+  {
+    "id": "high-special-9",
+    "name": "Le Corbeau",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "IX",
+    "value": 19,
+    "color": "#a8c9c2",
+    "omen": "Un corbeau connaît un secret qui peut te sauver. Il ne parle qu’à ceux qui savent écouter.",
+    "description": "Une source d’information cachée ; une tournure avantageuse des évènements ; un secret potentiellement bénéfique",
+    "note": ""
+  },
+  {
+    "id": "high-special-10",
+    "name": "Le Donjon",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "X",
+    "value": 20,
+    "color": "#8f7c99",
+    "omen": "Les murs les plus solides sont parfois ceux que tu portes dans ta tête. Une porte intérieure attend d’être ouverte.",
+    "description": "Isolement et emprisonnement ; avoir un état d’esprit si conservateur qu’on devient prisonnier de ses propres certitudes",
+    "note": ""
+  },
+  {
+    "id": "high-special-11",
+    "name": "Le Fantôme",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "XI",
+    "value": 21,
+    "color": "#b8a9d9",
+    "omen": "Une vieille connaissance refait surface avec un sourire que tu reconnais. Ce que tu as enterré vient réclamer son dû.",
+    "description": "Le passé qui ressurgit ; le retour d’un vieil ennemi ou la découverte d’un secret enfoui depuis longtemps",
+    "note": ""
+  },
+  {
+    "id": "high-special-12",
+    "name": "Le Sombre seigneur",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "XII",
+    "value": 22,
+    "color": "#c5a45f",
+    "omen": "Un pouvoir malveillant déplace les pièces sans quitter son trône. Ses plans te concernent déjà.",
+    "description": "Un unique individu puissant à la nature malveillante dont les objectifs peuvent avoir des conséquences énormes",
+    "note": ""
+  },
+  {
+    "id": "high-special-13",
+    "name": "Le Voyant",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "XIII",
+    "value": 23,
+    "color": "#a8c9c2",
+    "omen": "Une vision te montre le danger avant qu’il ne prenne forme. Tes choix peuvent encore changer la fin, si tu acceptes de voir clair.",
+    "description": "Inspiration et intellect affûté ; un évènement à venir dont les conséquences peuvent varier en fonction des décisions d’un esprit éclairé",
+    "note": ""
+  },
+  {
+    "id": "high-special-14",
+    "name": "Les Brumes",
+    "pack": "high",
+    "suit": "special",
+    "suitName": "Arcane majeur",
+    "rank": "XIV",
+    "value": 24,
+    "color": "#8f9bb3",
+    "omen": "La brume efface les repères et referme le chemin derrière toi. Le voyage sera inévitable, mais pas nécessairement solitaire.",
+    "description": "Quelque chose d’inattendu ou de mystérieux qui ne peut être évité ; une quête ou un voyage important qui mettra à l’épreuve l’esprit de celui qui l’entreprend",
+    "note": ""
+  }
 ];
-
-const COMMON_RANKS = [
-  { id: "A", label: "As", value: 1 },
-  { id: "2", label: "Deux", value: 2 },
-  { id: "3", label: "Trois", value: 3 },
-  { id: "4", label: "Quatre", value: 4 },
-  { id: "5", label: "Cinq", value: 5 },
-  { id: "6", label: "Six", value: 6 },
-  { id: "7", label: "Sept", value: 7 },
-  { id: "8", label: "Huit", value: 8 },
-  { id: "9", label: "Neuf", value: 9 },
-  { id: "10", label: "Dix", value: 10 },
-];
-
-const HIGH_RANKS = [
-  { id: "J", label: "Valet", value: 11 },
-  { id: "Q", label: "Dame", value: 12 },
-  { id: "K", label: "Roi", value: 13 },
-];
-
-const RANK_OMENS = {
-  A: "Un seuil s’ouvre là où tu voyais un mur.",
-  "2": "Deux routes se ressemblent. Une seule garde ta trace.",
-  "3": "Trois voix parlent. Une seule dit la vérité.",
-  "4": "Une porte apparemment close cache un passage.",
-  "5": "Une main secourable porte peut-être un couteau.",
-  "6": "Un ancien serment revient collecter ce qu’on lui doit.",
-  "7": "Le silence d’un témoin en dit plus qu’un discours.",
-  "8": "Ce qui était enterré commence à se souvenir.",
-  "9": "Une victoire proche cache son prix en petits caractères.",
-  "10": "Le cercle se referme, mais une issue reste possible.",
-  J: "Un messager frappe avant l’aube.",
-  Q: "Une volonté plus ancienne que la tienne entre en scène.",
-  K: "Un pouvoir déjà installé défend son territoire.",
-};
-
-function buildBaseDeck() {
-  const cards = [];
-  SUITS.forEach((suit) => {
-    COMMON_RANKS.forEach((rank) => {
-      cards.push({
-        id: `common-${suit.id}-${rank.id}`,
-        name: `${rank.label} des ${suit.name}`,
-        pack: "common",
-        suit: suit.id,
-        suitName: suit.name,
-        rank: rank.id,
-        value: rank.value,
-        color: suit.color,
-        omen: `${RANK_OMENS[rank.id]} ${suit.omen}`,
-        description: "",
-        note: "",
-      });
-    });
-    HIGH_RANKS.forEach((rank) => {
-      cards.push({
-        id: `high-${suit.id}-${rank.id}`,
-        name: `${rank.label} des ${suit.name}`,
-        pack: "high",
-        suit: suit.id,
-        suitName: suit.name,
-        rank: rank.id,
-        value: rank.value,
-        color: suit.color,
-        omen: `${RANK_OMENS[rank.id]} ${suit.omen}`,
-        description: "",
-        note: "",
-      });
-    });
-  });
-  [
-    { id: "rouge", name: "Le Joker rouge", color: "#e7a5b5", omen: "Le destin change de règle sans prévenir." },
-    { id: "noir", name: "Le Joker noir", color: "#b8a9d9", omen: "Une carte absente du jeu vient de prendre place." },
-  ].forEach((joker) => {
-    cards.push({
-      id: `high-special-${joker.id}`,
-      name: joker.name,
-      pack: "high",
-      suit: "special",
-      suitName: "Arcane",
-      rank: "*",
-      value: 14,
-      color: joker.color,
-      omen: joker.omen,
-      description: "",
-      note: "",
-    });
-  });
-  return cards;
-}
-
-const BASE_DECK = buildBaseDeck();
 
 function loadLocal(key, fallback) {
   try {
@@ -274,6 +880,8 @@ function deckPayload(cards) {
 
 function parseCsv(text) {
   if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const firstLine = text.split(/\r?\n/, 1)[0];
+  const delimiter = firstLine.includes(";") ? ";" : ",";
   const rows = [];
   let row = [];
   let field = "";
@@ -293,7 +901,7 @@ function parseCsv(text) {
       }
     } else if (char === '"' && field.length === 0) {
       inQuotes = true;
-    } else if (char === ",") {
+    } else if (char === delimiter) {
       row.push(field);
       field = "";
     } else if (char === "\n" || char === "\r") {
@@ -363,7 +971,7 @@ function parseDeckImport(text) {
         if (typeof card[field] !== "string") {
           throw new Error(`Carte ${card.id} : le champ « ${field} » doit être du texte.`);
         }
-        update[field] = card[field];
+        update[field] = card[field].trim();
       }
     });
     if (!Object.keys(update).length) {
@@ -751,7 +1359,7 @@ export default function App() {
         {activeReading && <button type="button" onClick={() => setScreen("mj")} className="mb-3 w-full rounded-2xl border border-[#a984b8]/25 bg-[#a984b8]/[.08] p-4 text-left hover:bg-[#a984b8]/[.13]"><div className="flex items-center justify-between gap-3"><div><div className="text-[10px] uppercase tracking-[.16em] text-[#bda3c7]">{activeReading.status === "completed" ? "Dernière lecture" : "Lecture en cours"}</div><div className="mt-1 text-sm text-[#eee5f1]">{formatDate(activeReading.createdAt)}</div></div><Badge tone={activeReading.status === "completed" ? "success" : "private"}>{progress} / 5 révélées</Badge></div><div className="mt-3 h-1 overflow-hidden rounded-full bg-white/[.07]"><div className="h-full rounded-full bg-[#b28cc2]" style={{ width: `${progress * 20}%` }} /></div></button>}
         <Button onClick={requestNewReading} className="flex w-full items-center justify-center gap-2"><Icon name="plus" />Nouvelle lecture</Button>
         <div className="mt-3 grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setScreen("deck")}><Icon name="deck" className="mr-2" />Deck</Button><Button variant="secondary" onClick={() => setScreen("history")}><Icon name="history" className="mr-2" />Historique</Button></div>
-        <div className="mt-8 rounded-xl border border-white/[.06] bg-white/[.02] p-4 text-center text-[11px] leading-5 text-[#756b7d]">54 cartes · 2 paquets · sauvegarde locale<br />Textes et illustrations initiales originaux et modifiables.</div>
+        <div className="mt-8 rounded-xl border border-white/[.06] bg-white/[.02] p-4 text-center text-[11px] leading-5 text-[#756b7d]">54 cartes · 40 communes · 14 arcanes majeurs<br />Contenu final intégré, sauvegarde locale et modifications possibles.</div>
       </div>
     );
   }
@@ -760,7 +1368,7 @@ export default function App() {
     return (
       <div>
         <Header title="Nouvelle lecture" eyebrow="Préparation secrète" onBack={() => setScreen("home")} />
-        <div className="mb-5 grid grid-cols-2 gap-3"><div className="rounded-2xl border border-white/[.07] bg-white/[.025] p-4"><div className="font-serif text-3xl text-[#d9c9df]">40</div><div className="mt-1 text-xs uppercase tracking-[.12em] text-[#8f8497]">Cartes communes</div></div><div className="rounded-2xl border border-[#c5a45f]/20 bg-[#c5a45f]/[.04] p-4"><div className="font-serif text-3xl text-[#dfbd72]">14</div><div className="mt-1 text-xs uppercase tracking-[.12em] text-[#9b8760]">Cartes supérieures</div></div></div>
+        <div className="mb-5 grid grid-cols-2 gap-3"><div className="rounded-2xl border border-white/[.07] bg-white/[.025] p-4"><div className="font-serif text-3xl text-[#d9c9df]">40</div><div className="mt-1 text-xs uppercase tracking-[.12em] text-[#8f8497]">Cartes communes</div></div><div className="rounded-2xl border border-[#c5a45f]/20 bg-[#c5a45f]/[.04] p-4"><div className="font-serif text-3xl text-[#dfbd72]">14</div><div className="mt-1 text-xs uppercase tracking-[.12em] text-[#9b8760]">Arcanes majeurs</div></div></div>
         <div className="mb-5 rounded-2xl border border-white/[.07] bg-white/[.025] p-4"><div className="mb-4 text-xs uppercase tracking-[.16em] text-[#a99fb0]">Les cinq positions</div><div className="space-y-4">{POSITIONS.map((position) => <div key={position.id} className="flex gap-3"><div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#9d7bab]/30 font-serif text-xs text-[#c4a5ce]">{position.numeral}</div><div><div className="text-sm text-[#e7dfea]">{position.title}</div><div className="mt-1 text-xs leading-5 text-[#857a8d]">{position.description}</div></div></div>)}</div></div>
         <div className="mb-5 rounded-xl border border-[#d2a85f]/20 bg-[#d2a85f]/[.05] p-4 text-xs leading-5 text-[#c7b28a]">Le tirage reste visible uniquement en mode MJ. Le mode public commence avec tous les dos retournés.</div>
         <Button onClick={startReading} disabled={shuffling} className="flex w-full items-center justify-center gap-2"><Icon name="shuffle" />Mélanger et tirer</Button>
@@ -779,7 +1387,8 @@ export default function App() {
         <div className="space-y-3">{activeReading.entries.map((entry, index) => {
           const position = POSITIONS.find((item) => item.id === entry.positionId);
           const usedIds = activeReading.entries.filter((_, otherIndex) => otherIndex !== index).map((item) => item.card.id);
-          const choices = deck.filter((card) => card.pack === entry.card.pack && !usedIds.includes(card.id));
+          const legacyCard = deck.some((card) => card.id === entry.card.id) ? [] : [entry.card];
+          const choices = [...legacyCard, ...deck.filter((card) => card.pack === entry.card.pack && !usedIds.includes(card.id))];
           return <details key={position.id} className="group overflow-hidden rounded-2xl border border-white/[.07] bg-white/[.025] open:bg-white/[.04]"><summary className="flex cursor-pointer list-none items-center gap-3 p-4"><div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[.07] bg-black/20"><SuitIcon suit={entry.card.suit} size={28} color={entry.card.color} /></div><div className="min-w-0 flex-1"><div className="text-[10px] uppercase tracking-[.14em] text-[#8f7c99]">{position.numeral} · {position.short}</div><div className="mt-1 truncate text-sm text-[#e9e0ec]">{entry.card.name}</div></div><div className="flex flex-col items-end gap-1">{entry.modified && <Badge>Modifiée</Badge>}{entry.revealed ? <Badge tone="success">Révélée</Badge> : <Badge>Secrète</Badge>}</div></summary><div className="border-t border-white/[.06] p-4"><label className="mb-2 block text-xs text-[#a99fb0]">Carte attribuée</label><select value={entry.card.id} onChange={(event) => replaceCard(index, event.target.value)} className="mb-4 min-h-11 w-full rounded-xl border border-white/10 bg-[#100d16] px-3 text-sm text-[#e9e0ec]">{choices.map((card) => <option key={card.id} value={card.id}>{card.name}</option>)}</select><label className="mb-2 block text-xs text-[#a99fb0]">Lieu ou événement associé</label><input value={entry.location} onChange={(event) => updateEntry(index, "location", event.target.value)} placeholder="Ex. bibliothèque du château" className="mb-4 min-h-11 w-full rounded-xl border border-white/10 bg-[#100d16] px-3 text-sm text-[#e9e0ec] outline-none placeholder:text-[#5f5667] focus:border-[#a984b8]" /><label className="mb-2 block text-xs text-[#a99fb0]">Note secrète du MJ</label><textarea value={entry.note} onChange={(event) => updateEntry(index, "note", event.target.value)} placeholder="Intention, PNJ, indice à donner…" rows={3} className="w-full resize-none rounded-xl border border-white/10 bg-[#100d16] p-3 text-sm leading-6 text-[#e9e0ec] outline-none placeholder:text-[#5f5667] focus:border-[#a984b8]" /><div className="mt-3 rounded-lg bg-black/20 p-3 text-xs leading-5 text-[#9b8fa3]">{entry.card.omen}</div>{entry.card.description && <div className="mt-2 rounded-lg bg-black/20 p-3 text-xs leading-5 text-[#b7aabc]">{entry.card.description}</div>}</div></details>;
         })}</div>
         <Button onClick={openPublicReading} className="mt-5 flex w-full items-center justify-center gap-2"><Icon name="eye" />Ouvrir la lecture publique</Button>
@@ -835,11 +1444,11 @@ export default function App() {
     return (
       <div>
         <Header title="Deck & textes" eyebrow="54 cartes personnalisables" onBack={() => setScreen("home")} action={<button type="button" onClick={() => setModal({ type: "reset-deck" })} className="rounded-lg p-2 text-[#9b8fa3] hover:bg-white/5 hover:text-white" aria-label="Restaurer le deck"><Icon name="history" /></button>} />
-        <div className="mb-4 rounded-xl border border-[#d2a85f]/20 bg-[#d2a85f]/[.05] p-4 text-xs leading-5 text-[#c7b28a]">La base utilise la correspondance d’un jeu de 54 cartes. Les noms et présages initiaux sont originaux. Modifie chaque carte pour y mettre le contenu que tu as le droit d’utiliser.</div>
+        <div className="mb-4 rounded-xl border border-[#d2a85f]/20 bg-[#d2a85f]/[.05] p-4 text-xs leading-5 text-[#c7b28a]">La base contient les 40 cartes communes et les 14 arcanes majeurs de ton CSV final. Tu peux encore modifier chaque carte localement.</div>
         <div className="mb-3 grid grid-cols-2 gap-2"><Button variant="secondary" onClick={openImport} className="px-2 text-xs">Importer</Button><Button variant="secondary" onClick={exportDeck} className="px-2 text-xs">Exporter JSON</Button><Button variant="secondary" onClick={() => downloadJson("tarokka-modele-descriptions.json", deckPayload(BASE_DECK))} className="px-2 text-xs">Modèle JSON</Button><Button variant="secondary" onClick={() => downloadDeckCsv(BASE_DECK, "tarokka-modele-descriptions.csv")} className="px-2 text-xs">Modèle CSV</Button></div>
         <div className="mb-4 text-xs text-[#8f7c99]">{deck.filter((card) => card.description && card.description.trim()).length} / 54 descriptions complètes</div>
         <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Rechercher une carte" className="mb-3 min-h-12 w-full rounded-xl border border-white/10 bg-white/[.04] px-4 text-sm text-[#e9e0ec] outline-none placeholder:text-[#655b6d] focus:border-[#a984b8]" />
-        <div className="mb-4 grid grid-cols-3 gap-2">{[{ id: "all", label: "Toutes" }, { id: "common", label: "Communes" }, { id: "high", label: "Supérieures" }].map((item) => <button key={item.id} type="button" onClick={() => setFilter(item.id)} className={`min-h-10 rounded-lg border text-xs ${filter === item.id ? "border-[#a984b8]/40 bg-[#a984b8]/15 text-[#d9c2e1]" : "border-white/[.07] text-[#857a8d]"}`}>{item.label}</button>)}</div>
+        <div className="mb-4 grid grid-cols-3 gap-2">{[{ id: "all", label: "Toutes" }, { id: "common", label: "Communes" }, { id: "high", label: "Arcanes" }].map((item) => <button key={item.id} type="button" onClick={() => setFilter(item.id)} className={`min-h-10 rounded-lg border text-xs ${filter === item.id ? "border-[#a984b8]/40 bg-[#a984b8]/15 text-[#d9c2e1]" : "border-white/[.07] text-[#857a8d]"}`}>{item.label}</button>)}</div>
         <div className="mb-3 text-xs text-[#756b7d]">{filtered.length} carte{filtered.length > 1 ? "s" : ""} affichée{filtered.length > 1 ? "s" : ""}</div>
         <div className="space-y-2">{filtered.map((card) => <button key={card.id} type="button" onClick={() => setEditingCard({ ...card })} className="flex w-full items-center gap-3 rounded-xl border border-white/[.06] bg-white/[.025] p-3 text-left hover:bg-white/[.05]"><div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/[.06] bg-black/20"><SuitIcon suit={card.suit} size={27} color={card.color} /></div><div className="min-w-0 flex-1"><div className="truncate text-sm text-[#e5dce8]">{card.name}</div><div className="mt-1 text-[10px] uppercase tracking-[.12em] text-[#7f7487]">{card.pack === "high" ? "Supérieur" : "Commun"} · {card.suitName}</div></div><Icon name="arrow" size={17} /></button>)}</div>
       </div>
@@ -866,7 +1475,7 @@ export default function App() {
     if (modal.type === "new") return <Modal title="Lancer un nouveau tirage ?" onClose={() => setModal(null)}><p className="mb-5 text-sm leading-6 text-[#a99fb0]">La lecture active reste dans l’historique. Son tirage ne sera pas effacé.</p><div className="grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setModal(null)}>Annuler</Button><Button onClick={() => { setModal(null); setScreen("new"); }}>Continuer</Button></div></Modal>;
     if (modal.type === "exit-public") return <Modal title="Quitter le mode public ?" onClose={() => setModal(null)}><p className="mb-5 text-sm leading-6 text-[#a99fb0]">L’écran MJ révèle les cinq cartes et tes notes secrètes. Vérifie que les joueurs ne regardent plus l’appareil.</p><div className="grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setModal(null)}>Rester ici</Button><Button onClick={() => { setModal(null); setScreen("mj"); }}>Ouvrir le mode MJ</Button></div></Modal>;
     if (modal.type === "delete") return <Modal title="Supprimer cette lecture ?" onClose={() => setModal(null)}><p className="mb-5 text-sm leading-6 text-[#a99fb0]">Ses cartes, ses notes et sa progression seront définitivement retirées de ce navigateur.</p><div className="grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setModal(null)}>Annuler</Button><Button variant="danger" onClick={() => deleteReading(modal.reading.id)}>Supprimer</Button></div></Modal>;
-    if (modal.type === "reset-deck") return <Modal title="Restaurer le deck initial ?" onClose={() => setModal(null)}><p className="mb-5 text-sm leading-6 text-[#a99fb0]">Tous les noms, présages, descriptions et notes personnalisées seront remplacés par le contenu original du prototype.</p><div className="grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setModal(null)}>Annuler</Button><Button variant="danger" onClick={resetDeck}>Restaurer</Button></div></Modal>;
+    if (modal.type === "reset-deck") return <Modal title="Restaurer le deck initial ?" onClose={() => setModal(null)}><p className="mb-5 text-sm leading-6 text-[#a99fb0]">Tes modifications locales seront remplacées par le contenu du CSV final intégré.</p><div className="grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setModal(null)}>Annuler</Button><Button variant="danger" onClick={resetDeck}>Restaurer</Button></div></Modal>;
     if (modal.type === "reset-all") return <Modal title="Tout effacer ?" onClose={() => setModal(null)}><p className="mb-5 text-sm leading-6 text-[#a99fb0]">Les lectures, l’historique, les réglages et les cartes personnalisées seront supprimés. Pense à exporter une sauvegarde avant.</p><div className="grid grid-cols-2 gap-3"><Button variant="secondary" onClick={() => setModal(null)}>Annuler</Button><Button variant="danger" onClick={resetAll}>Tout effacer</Button></div></Modal>;
     return null;
   }

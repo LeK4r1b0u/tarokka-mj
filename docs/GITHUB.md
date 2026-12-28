@@ -2,43 +2,48 @@
 
 ## État actuel
 
-Le dépôt privé `LeK4r1b0u/tarokka-mj` a été créé manuellement par l’utilisateur.
+Le dépôt public `LeK4r1b0u/tarokka-mj` a été créé manuellement par l’utilisateur. La publication publique a été confirmée explicitement.
 
-La création automatique avait précédemment été refusée avec l’erreur `403 Resource not accessible by integration`. Après la création manuelle, une tentative de `push_files` sur `main` a échoué avec `404 Not Found` lors de la résolution de la branche par défaut.
+La première version du projet a été poussée manuellement sur `main` depuis le Mac avec un token personnel. La branche locale suit `origin/main`.
 
-Le connecteur ne voit donc pas le nouveau dépôt. Aucun fichier n’a été poussé et aucun ticket n’a été créé. La piste probable est un GitHub App qui n’a pas encore été autorisé sur ce dépôt.
+Le connecteur GitHub App sait lire le dépôt, mais ses écritures ont précédemment été refusées avec `403 Resource not accessible by integration`. Aucun ticket n’a été créé par le connecteur.
 
-## Débloquer le connecteur
+La version 0.3.0 avec le CSV final, les 14 arcanes majeurs, le générateur d’icônes et les nouveaux tests est préparée dans le canvas et dans le projet de travail. Elle n’a pas encore été poussée.
 
-Dans les réglages du GitHub App connecté à Vibe, autoriser l’accès au dépôt `tarokka-mj`, puis réessayer une seule fois le push sur `main`.
+## Prochaine synchronisation manuelle
 
-Si l’erreur 404 persiste, utiliser le push manuel ci-dessous sans multiplier les tentatives du connecteur.
-
-## Push manuel de secours
-
-Décompresser l’archive, puis depuis le dossier `tarokka-pwa` :
+Après avoir remplacé les fichiers du dossier local par ceux de la nouvelle archive, lancer depuis le dossier du projet :
 
 ```bash
-git init
 git add .
-git commit -m "Initialiser Tarokka MJ"
-git branch -M main
-git remote add origin https://github.com/LeK4r1b0u/tarokka-mj.git
-git push -u origin main
+git commit -m "Intégrer le deck final et préparer la PWA"
+git push
 ```
 
-Ces commandes supposent que Git et l’authentification GitHub sont déjà configurés sur la machine. Elles incluent les PNG binaires, que le connecteur texte ne doit pas transporter sous forme de chaîne sous peine de les corrompre.
+Ne lancer ce commit qu’après avoir vérifié les changements avec `git status` et `git diff`.
+
+## Permissions du connecteur
+
+Pour permettre au connecteur de publier directement, accorder au GitHub App connecté à Vibe l’accès à `tarokka-mj` avec `Contents: Read and write`.
+
+Pour créer ensuite les tickets, accorder également `Issues: Read and write`.
+
+## Icônes et limite du connecteur
+
+Le connecteur transporte du texte. Les trois PNG sont donc décrits en base64 dans `scripts/generate-icons.mjs` et restaurés à l’identique par Node.js, sans dépendance externe.
+
+La restauration a été vérifiée par comparaison des empreintes SHA-256 avant suppression et après régénération. Les commandes `npm run dev` et `npm run build` restaurent automatiquement les icônes. Les PNG générés sont ignorés par Git.
 
 ## Organisation prévue des tickets
 
-Le connecteur ne propose pas de création de GitHub Projects board. Le suivi utilisera une issue parente et des sous-issues après le premier push.
+Le suivi utilisera une issue parente et des sous-issues.
 
 Issue parente : `Suivi de production Tarokka MJ`.
 
 Sous-issues prévues :
 
 1. `Valider le build Vite en local`, statut Todo.
-2. `Finaliser les descriptions des 54 cartes`, statut In progress.
+2. `Synchroniser la version 0.3.0 et le deck final`, statut Todo.
 3. `Valider le manifeste, les icônes et le hors ligne`, statut Todo.
 4. `Tester l’installation PWA sur téléphone`, statut Backlog.
 5. `Choisir et configurer l’hébergement HTTPS`, statut Backlog.

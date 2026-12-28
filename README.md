@@ -7,7 +7,8 @@ Ce dépôt part du prototype React validé dans le canvas. Il ajoute une structu
 ## État du projet
 
 - Prototype fonctionnel : tirage, mode MJ privé, lecture publique, notes, historique et export.
-- Contenu : 54 cartes, descriptions complètes, notes MJ, import et export JSON et CSV.
+- Contenu : deck final de 54 cartes, avec 40 communes et 14 arcanes majeurs, noms, présages et descriptions intégrés.
+- Import et export : JSON et CSV à virgules ou points-virgules.
 - Tests : moteur de tirage et imports exécutables avec Node.js seul.
 - PWA : première implémentation du manifeste, des icônes et du cache hors ligne.
 - Validation restante : build Vite, tests sur navigateurs et téléphones, publication HTTPS.
@@ -26,6 +27,7 @@ Aucune base de données, aucun backend et aucun compte développeur mobile ne so
 
 ```bash
 npm install
+npm run icons
 npm test
 npm run dev
 ```
@@ -37,6 +39,12 @@ Les tests utilisent uniquement les modules natifs de Node.js. Tu peux aussi les 
 ```bash
 node tests/engine.test.cjs
 ```
+
+## Icônes PNG
+
+Les trois PNG sont restaurés à l’identique par `npm run icons`, sans dépendance externe. Ils le sont aussi automatiquement avant `npm run dev` et `npm run build`.
+
+Leur source base64 se trouve dans `scripts/generate-icons.mjs`. Cela permet au connecteur GitHub texte de publier le projet sans corrompre les octets binaires. Les PNG générés sont ignorés par Git.
 
 ## Tester la version de production en local
 
@@ -64,8 +72,9 @@ src/main.jsx                Point d’entrée et enregistrement du service worke
 src/index.css               Styles Tailwind et styles globaux
 public/manifest.webmanifest Métadonnées d’installation
 public/sw.js                Précache, cache hors ligne et nettoyage des versions
-public/icons/               Icônes originales
+public/icons/               Icônes originales et PNG générés
 public/_headers             Consignes de cache pour les hébergeurs compatibles
+scripts/generate-icons.mjs  Restauration des PNG sans dépendance
 content/                    Modèles JSON et CSV des 54 cartes
 tests/engine.test.cjs       Tests sans dépendances externes
 docs/SUIVI.md               État et prochaines étapes
@@ -73,7 +82,7 @@ docs/SUIVI.md               État et prochaines étapes
 
 ## Descriptions des cartes
 
-Les modèles se trouvent dans `content/`. Dans l’application, ouvre Deck & textes puis Importer pour charger un fichier JSON ou CSV.
+Le deck final est déjà intégré dans `src/App.jsx` et dans les modèles de `content/`. Dans l’application, ouvre Deck & textes puis Importer pour charger un fichier JSON ou un CSV à virgules ou à points-virgules.
 
 Champs acceptés :
 
@@ -102,7 +111,7 @@ Le fichier `public/_headers` demande de ne pas mettre `sw.js` en cache longue du
 
 À chaque version publiée :
 
-1. Incrémente `CACHE_NAME` dans `public/sw.js`, par exemple de `tarokka-shell-v1` à `tarokka-shell-v2`.
+1. Incrémente `CACHE_NAME` dans `public/sw.js`, par exemple de `tarokka-shell-v2` à `tarokka-shell-v3`.
 2. Incrémente la version du projet si nécessaire.
 3. Compile et publie.
 4. Vérifie qu’une ancienne version est remplacée sans perdre les données locales.
@@ -117,4 +126,4 @@ Pense à exporter régulièrement les données. Le stockage du navigateur n’es
 
 ## Droits et confidentialité
 
-Les textes et icônes initiaux du prototype sont originaux. Aucune illustration officielle n’est incluse. Ce dépôt privé n’accorde aucune licence sur le contenu ajouté ultérieurement. Vérifie les droits avant toute publication publique.
+Les icônes SVG initiales du prototype sont originales. Les textes du deck final sont fournis par l’utilisateur. Aucune illustration officielle n’est incluse. Ce dépôt n’accorde aucune licence sur le contenu ajouté ultérieurement. La publication publique a été confirmée explicitement, mais ne publie pas de notes privées ou de contenu officiel sans les droits nécessaires.

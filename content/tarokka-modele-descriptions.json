@@ -4,380 +4,380 @@
   "cards": [
     {
       "id": "common-swords-A",
-      "name": "As des Épées",
+      "name": "La Vengeresse",
       "omen": "Un seuil s’ouvre là où tu voyais un mur. Une décision tranchante approche.",
-      "description": "",
+      "description": "Justice et réparation des injustices par vengeance ; individus investis dans une quête pour débarrasser le mon d’un grand mal",
       "note": ""
     },
     {
       "id": "common-swords-2",
-      "name": "Deux des Épées",
+      "name": "Le Paladin",
       "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une décision tranchante approche.",
-      "description": "",
+      "description": "Combattants altruistes et justes ; individus intègres qui vivent en suivant un code d’honneur",
       "note": ""
     },
     {
       "id": "common-swords-3",
-      "name": "Trois des Épées",
+      "name": "Le Soldat",
       "omen": "Trois voix parlent. Une seule dit la vérité. Une décision tranchante approche.",
-      "description": "",
+      "description": "Guerre et sacrifice ; l’endurance pour résister à une grande adversité",
       "note": ""
     },
     {
       "id": "common-swords-4",
-      "name": "Quatre des Épées",
+      "name": "Le Mercenaire",
       "omen": "Une porte apparemment close cache un passage. Une décision tranchante approche.",
-      "description": "",
+      "description": "Force intérieure et courage ; individus qui combattent pour le pouvoir et les richesses",
       "note": ""
     },
     {
       "id": "common-swords-5",
-      "name": "Cinq des Épées",
+      "name": "Le Myrmidon",
       "omen": "Une main secourable porte peut-être un couteau. Une décision tranchante approche.",
-      "description": "",
+      "description": "Grands héros ; un soudain revers du destin ; la victoire du probable perdant contre un puissant ennemi",
       "note": ""
     },
     {
       "id": "common-swords-6",
-      "name": "Six des Épées",
+      "name": "Le Berserker",
       "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une décision tranchante approche.",
-      "description": "",
+      "description": "L’aspect brutal et barbare de la guerre ; soif de sang ; individus dont la nature est bestiale",
       "note": ""
     },
     {
       "id": "common-swords-7",
-      "name": "Sept des Épées",
+      "name": "L’Encapuchonné",
       "omen": "Le silence d’un témoin en dit plus qu’un discours. Une décision tranchante approche.",
-      "description": "",
+      "description": "Bigoterie, intolérance et xénophobie ; une présence mystérieuse ou un nouveau venu",
       "note": ""
     },
     {
       "id": "common-swords-8",
-      "name": "Huit des Épées",
+      "name": "Le Dictateur",
       "omen": "Ce qui était enterré commence à se souvenir. Une décision tranchante approche.",
-      "description": "",
+      "description": "Tous les défauts des gouvernements et du commandement ; individus qui règnent par la peur et la violence",
       "note": ""
     },
     {
       "id": "common-swords-9",
-      "name": "Neuf des Épées",
+      "name": "Le Tortionnaire",
       "omen": "Une victoire proche cache son prix en petits caractères. Une décision tranchante approche.",
-      "description": "",
+      "description": "L’imminence d’une souffrance ou d’une impitoyable cruauté ; individu irrémédiablement malfaisant ou sadique",
       "note": ""
     },
     {
       "id": "common-swords-10",
-      "name": "Dix des Épées",
+      "name": "Le Combattant",
       "omen": "Le cercle se referme, mais une issue reste possible. Une décision tranchante approche.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-swords-J",
-      "name": "Valet des Épées",
-      "omen": "Un messager frappe avant l’aube. Une décision tranchante approche.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-swords-Q",
-      "name": "Dame des Épées",
-      "omen": "Une volonté plus ancienne que la tienne entre en scène. Une décision tranchante approche.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-swords-K",
-      "name": "Roi des Épées",
-      "omen": "Un pouvoir déjà installé défend son territoire. Une décision tranchante approche.",
-      "description": "",
+      "description": "Force et puissance personnifiées ; violence ; ceux qui utilisent la force pour atteindre leurs objectifs",
       "note": ""
     },
     {
       "id": "common-glyphs-A",
-      "name": "As des Glyphes",
+      "name": "Le Moine",
       "omen": "Un seuil s’ouvre là où tu voyais un mur. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Sérénité ; force intérieure et indépendance ; assurance suprême sans arrogance",
       "note": ""
     },
     {
       "id": "common-glyphs-2",
-      "name": "Deux des Glyphes",
+      "name": "Le Missionnaire",
       "omen": "Deux routes se ressemblent. Une seule garde ta trace. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Individus qui transmettent sagesse et foi ; avertissement quant à la propagation de la peur et de l’ignorance",
       "note": ""
     },
     {
       "id": "common-glyphs-3",
-      "name": "Trois des Glyphes",
+      "name": "La Guérisseuse",
       "omen": "Trois voix parlent. Une seule dit la vérité. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Guérison ; maladie mentale, maladie physique, ou malédiction contagieuse ; individus versés dans l’application des soins",
       "note": ""
     },
     {
       "id": "common-glyphs-4",
-      "name": "Quatre des Glyphes",
+      "name": "La Bergère",
       "omen": "Une porte apparemment close cache un passage. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Individus qui protègent autrui ; quelqu’un qui porte un fardeau bien trop lourd pour lui tout seul",
       "note": ""
     },
     {
       "id": "common-glyphs-5",
-      "name": "Cinq des Glyphes",
+      "name": "Le Druide",
       "omen": "Une main secourable porte peut-être un couteau. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Ambivalence et cruauté de la nature et de ceux attirés par elle : trouble intérieur",
       "note": ""
     },
     {
       "id": "common-glyphs-6",
-      "name": "Six des Glyphes",
+      "name": "L’Anarchiste",
       "omen": "Un ancien serment revient collecter ce qu’on lui doit. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Changement fondamental d’un individu dont les convictions sont mises à l’épreuve",
       "note": ""
     },
     {
       "id": "common-glyphs-7",
-      "name": "Sept des Glyphes",
+      "name": "Le Charlatan",
       "omen": "Le silence d’un témoin en dit plus qu’un discours. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Menteurs ; individus qui prétendent croire à quelque chose mais qui croient, en réalité, à autre chose",
       "note": ""
     },
     {
       "id": "common-glyphs-8",
-      "name": "Huit des Glyphes",
+      "name": "L’Evêque",
       "omen": "Ce qui était enterré commence à se souvenir. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Stricte adhésion à un code ou une croyance ; individus qui complotent et planifient",
       "note": ""
     },
     {
       "id": "common-glyphs-9",
-      "name": "Neuf des Glyphes",
+      "name": "Le Traître",
       "omen": "Une victoire proche cache son prix en petits caractères. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Trahison de quelqu’un de proche et de fiable ; un amoindrissement ou une perte de foi",
       "note": ""
     },
     {
       "id": "common-glyphs-10",
-      "name": "Dix des Glyphes",
+      "name": "Le Prêtre",
       "omen": "Le cercle se referme, mais une issue reste possible. Un signe ancien attend d’être lu.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-glyphs-J",
-      "name": "Valet des Glyphes",
-      "omen": "Un messager frappe avant l’aube. Un signe ancien attend d’être lu.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-glyphs-Q",
-      "name": "Dame des Glyphes",
-      "omen": "Une volonté plus ancienne que la tienne entre en scène. Un signe ancien attend d’être lu.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-glyphs-K",
-      "name": "Roi des Glyphes",
-      "omen": "Un pouvoir déjà installé défend son territoire. Un signe ancien attend d’être lu.",
-      "description": "",
+      "description": "Eveil spirituel ; individus qui suivent une divinité, un système de valeur ou un but supérieur",
       "note": ""
     },
     {
       "id": "common-coins-A",
-      "name": "As des Pièces",
+      "name": "La Bretteuse",
       "omen": "Un seuil s’ouvre là où tu voyais un mur. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Individus qui aiment l’argent mais le distribuent pourtant sans compter ; vauriens ou canailles sympathiques",
       "note": ""
     },
     {
       "id": "common-coins-2",
-      "name": "Deux des Pièces",
+      "name": "La Philanthrope",
       "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Oeuvre de bienfaisance et don à grande échelle ; individus qui utilisent leurs richesses pour combattre le mal et les maladies",
       "note": ""
     },
     {
       "id": "common-coins-3",
-      "name": "Trois des Pièces",
+      "name": "Le Négociant",
       "omen": "Trois voix parlent. Une seule dit la vérité. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Commerce ; contrebande et marché noir ; troc équitable et juste",
       "note": ""
     },
     {
       "id": "common-coins-4",
-      "name": "Quatre des Pièces",
+      "name": "La Marchande",
       "omen": "Une porte apparemment close cache un passage. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Une marchandise rare ou une opportunité d’affaires ; opérations commerciales dangereuses ou malhonnêtes",
       "note": ""
     },
     {
       "id": "common-coins-5",
-      "name": "Cinq des Pièces",
+      "name": "Le Membre de guilde",
       "omen": "Une main secourable porte peut-être un couteau. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Individus au même état d’esprit rassemblés autour d’un objectif commun ; fierté du travail bien fait",
       "note": ""
     },
     {
       "id": "common-coins-6",
-      "name": "Six des Pièces",
+      "name": "Le Mendiant",
       "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Changement soudain de statut ou revers économique",
       "note": ""
     },
     {
       "id": "common-coins-7",
-      "name": "Sept des Pièces",
+      "name": "La Voleuse",
       "omen": "Le silence d’un témoin en dit plus qu’un discours. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Individus qui volent ou cambriolent ; perte d’un bien, de la beauté, de l’innocence, d’une amitié ou de réputation",
       "note": ""
     },
     {
       "id": "common-coins-8",
-      "name": "Huit des Pièces",
+      "name": "Le Percepteur",
       "omen": "Ce qui était enterré commence à se souvenir. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Corruption ; honnêteté au sein d’un gouvernement ou d’une organisation corrompus",
       "note": ""
     },
     {
       "id": "common-coins-9",
-      "name": "Neuf des Pièces",
+      "name": "L’Avare",
       "omen": "Une victoire proche cache son prix en petits caractères. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Richesses amassées ; individus irrémédiablement mécontents ou qui estiment que l’argent est insignifiant",
       "note": ""
     },
     {
       "id": "common-coins-10",
-      "name": "Dix des Pièces",
+      "name": "Le Roublard",
       "omen": "Le cercle se referme, mais une issue reste possible. Une dette ou un trésor change de main.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-coins-J",
-      "name": "Valet des Pièces",
-      "omen": "Un messager frappe avant l’aube. Une dette ou un trésor change de main.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-coins-Q",
-      "name": "Dame des Pièces",
-      "omen": "Une volonté plus ancienne que la tienne entre en scène. Une dette ou un trésor change de main.",
-      "description": "",
-      "note": ""
-    },
-    {
-      "id": "high-coins-K",
-      "name": "Roi des Pièces",
-      "omen": "Un pouvoir déjà installé défend son territoire. Une dette ou un trésor change de main.",
-      "description": "",
+      "description": "Tous ceux pour qui l’argent est important ; individus qui pensent que l’argent est la clé de leur succès",
       "note": ""
     },
     {
       "id": "common-stars-A",
-      "name": "As des Étoiles",
+      "name": "La Transmutatrice",
       "omen": "Un seuil s’ouvre là où tu voyais un mur. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Une nouvelle découverte ; l’avènement de choses inattendues ; chaos et conséquences imprévues",
       "note": ""
     },
     {
       "id": "common-stars-2",
-      "name": "Deux des Étoiles",
+      "name": "La Devineresse",
       "omen": "Deux routes se ressemblent. Une seule garde ta trace. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "La recherche de connaissances tempérée par la sagesse ; vérité et honnêteté ; sages et prophétie",
       "note": ""
     },
     {
       "id": "common-stars-3",
-      "name": "Trois des Étoiles",
+      "name": "L’Enchanteresse",
       "omen": "Trois voix parlent. Une seule dit la vérité. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Trouble intime provoqué par la confusion, peur de l’échec ou fausse information",
       "note": ""
     },
     {
       "id": "common-stars-4",
-      "name": "Quatre des Étoiles",
+      "name": "L’Abjuratrice",
       "omen": "Une porte apparemment close cache un passage. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Individus guidés par la logique, le raisonnement ; information ou indice négligés mais pourtant importants",
       "note": ""
     },
     {
       "id": "common-stars-5",
-      "name": "Cinq des Étoiles",
+      "name": "L’Elémentaliste",
       "omen": "Une main secourable porte peut-être un couteau. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Triomphe de la nature sur la civilisation ; désastres naturels et récoltes abondantes",
       "note": ""
     },
     {
       "id": "common-stars-6",
-      "name": "Six des Étoiles",
+      "name": "L’Evocatrice",
       "omen": "Un ancien serment revient collecter ce qu’on lui doit. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Puissance magique ou surnaturelle incontrôlable ; magie à des fins destructices",
       "note": ""
     },
     {
       "id": "common-stars-7",
-      "name": "Sept des Étoiles",
+      "name": "L’Illusionniste",
       "omen": "Le silence d’un témoin en dit plus qu’un discours. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Mensonges et tromperie ; grandes conspirations ; sociétés secrètes ; présence d’un arnaqueur ou d’un saboteur",
       "note": ""
     },
     {
       "id": "common-stars-8",
-      "name": "Huit des Étoiles",
+      "name": "Le Nécromancien",
       "omen": "Ce qui était enterré commence à se souvenir. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Événement anormaux et obsessions maladives ; individus engagés sur la voie de la destruction",
       "note": ""
     },
     {
       "id": "common-stars-9",
-      "name": "Neuf des Étoiles",
+      "name": "L’Invocatrice",
       "omen": "Une victoire proche cache son prix en petits caractères. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "L'imminence d'une menace surnaturelle imprévue ; individus qui se voient comme les égaux des dieux",
       "note": ""
     },
     {
       "id": "common-stars-10",
-      "name": "Dix des Étoiles",
+      "name": "Le Magicien",
       "omen": "Le cercle se referme, mais une issue reste possible. Une constellation indique un chemin incertain.",
-      "description": "",
+      "description": "Mystères et énigmes ; l’inconnu ; individus qui briguent par le pouvoir magique et de grandes connaissance",
       "note": ""
     },
     {
-      "id": "high-stars-J",
-      "name": "Valet des Étoiles",
-      "omen": "Un messager frappe avant l’aube. Une constellation indique un chemin incertain.",
-      "description": "",
+      "id": "high-special-1",
+      "name": "L’Artefact",
+      "omen": "Une relique capable de changer la partie sommeille quelque part. La protéger, la voler ou la détruire aura un prix.",
+      "description": "L’importance d’un objet matériellement que l’on doit obtenir, protéger ou détruire à tout prix",
       "note": ""
     },
     {
-      "id": "high-stars-Q",
-      "name": "Dame des Étoiles",
-      "omen": "Une volonté plus ancienne que la tienne entre en scène. Une constellation indique un chemin incertain.",
-      "description": "",
+      "id": "high-special-2",
+      "name": "L’Homme brisé",
+      "omen": "Une défaite ancienne laisse encore une place vide à table. Quelqu’un pourrait en faire une force, ou un piège.",
+      "description": "Défaite, échec et désespoir ; la perte de quelque chose ou de quelqu’un d’important, qui provoque un sentiment d’incomplétude",
       "note": ""
     },
     {
-      "id": "high-stars-K",
-      "name": "Roi des Étoiles",
-      "omen": "Un pouvoir déjà installé défend son territoire. Une constellation indique un chemin incertain.",
-      "description": "",
+      "id": "high-special-3",
+      "name": "L’innocente",
+      "omen": "Une vie précieuse ignore le danger qui la chasse. La protéger pourrait te mettre dans le viseur de Strahd.",
+      "description": "Un être d’une grande importance dont la vie est en danger (et qui peut être sans défense ou simplement inconscient du péril)",
       "note": ""
     },
     {
-      "id": "high-special-rouge",
-      "name": "Le Joker rouge",
-      "omen": "Le destin change de règle sans prévenir.",
-      "description": "",
+      "id": "high-special-4",
+      "name": "La Bête",
+      "omen": "Une rage ancienne se cache derrière un visage familier. Ne confonds pas la cage avec la bête.",
+      "description": "Une rage ou une passion importante ; quelque chose de bestial ou de nocif, sous-jacent ou qui se cache au vu et su de tous",
       "note": ""
     },
     {
-      "id": "high-special-noir",
-      "name": "Le Joker noir",
-      "omen": "Une carte absente du jeu vient de prendre place.",
-      "description": "",
+      "id": "high-special-5",
+      "name": "La Marionnette",
+      "omen": "Quelqu’un tire les ficelles depuis l’ombre. La main qui te tend une aide pourrait ne pas être libre.",
+      "description": "La présence d’un espoir ou d’un séide au service d’une puissance supérieure ; une rencontre avec une personne manipulée ou un sous-fifre",
+      "note": ""
+    },
+    {
+      "id": "high-special-6",
+      "name": "La Tentatrice",
+      "omen": "Une offre trop belle cache un piège bien habillé. La tentation connaît déjà ton nom.",
+      "description": "Personne induite en erreur ou mise en danger par la tentation ou l’irresponsabilité ; quelqu’un qui tente autrui à des fins malveillantes",
+      "note": ""
+    },
+    {
+      "id": "high-special-7",
+      "name": "Le Bourreau",
+      "omen": "Une accusation circule plus vite que la vérité. La sentence pourrait tomber avant le procès.",
+      "description": "La mort imminente de quelqu’un injustement ou justement condamné ; fausses accusations ou poursuites judiciaires injustifiés",
+      "note": ""
+    },
+    {
+      "id": "high-special-8",
+      "name": "Le Cavalier",
+      "omen": "Un cavalier sans visage annonce une perte irréparable. Les portes closes ne l’arrêteront pas.",
+      "description": "La mort ; désastre sous la forme d’une perte de richesse ou de propriété, horrible défaire ou extinction d’une lignée",
+      "note": ""
+    },
+    {
+      "id": "high-special-9",
+      "name": "Le Corbeau",
+      "omen": "Un corbeau connaît un secret qui peut te sauver. Il ne parle qu’à ceux qui savent écouter.",
+      "description": "Une source d’information cachée ; une tournure avantageuse des évènements ; un secret potentiellement bénéfique",
+      "note": ""
+    },
+    {
+      "id": "high-special-10",
+      "name": "Le Donjon",
+      "omen": "Les murs les plus solides sont parfois ceux que tu portes dans ta tête. Une porte intérieure attend d’être ouverte.",
+      "description": "Isolement et emprisonnement ; avoir un état d’esprit si conservateur qu’on devient prisonnier de ses propres certitudes",
+      "note": ""
+    },
+    {
+      "id": "high-special-11",
+      "name": "Le Fantôme",
+      "omen": "Une vieille connaissance refait surface avec un sourire que tu reconnais. Ce que tu as enterré vient réclamer son dû.",
+      "description": "Le passé qui ressurgit ; le retour d’un vieil ennemi ou la découverte d’un secret enfoui depuis longtemps",
+      "note": ""
+    },
+    {
+      "id": "high-special-12",
+      "name": "Le Sombre seigneur",
+      "omen": "Un pouvoir malveillant déplace les pièces sans quitter son trône. Ses plans te concernent déjà.",
+      "description": "Un unique individu puissant à la nature malveillante dont les objectifs peuvent avoir des conséquences énormes",
+      "note": ""
+    },
+    {
+      "id": "high-special-13",
+      "name": "Le Voyant",
+      "omen": "Une vision te montre le danger avant qu’il ne prenne forme. Tes choix peuvent encore changer la fin, si tu acceptes de voir clair.",
+      "description": "Inspiration et intellect affûté ; un évènement à venir dont les conséquences peuvent varier en fonction des décisions d’un esprit éclairé",
+      "note": ""
+    },
+    {
+      "id": "high-special-14",
+      "name": "Les Brumes",
+      "omen": "La brume efface les repères et referme le chemin derrière toi. Le voyage sera inévitable, mais pas nécessairement solitaire.",
+      "description": "Quelque chose d’inattendu ou de mystérieux qui ne peut être évité ; une quête ou un voyage important qui mettra à l’épreuve l’esprit de celui qui l’entreprend",
       "note": ""
     }
   ]
